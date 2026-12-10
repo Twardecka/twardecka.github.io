@@ -100,8 +100,11 @@ h3{font-size:1.17rem;line-height:1.36;font-weight:700;letter-spacing:-.018em}
 .position{margin:.15rem 0 0;color:#5f5a60;font-size:.94rem;grid-column:1 / -1;line-height:1.5}
 .role-summary{grid-column:1 / -1;margin-top:.3rem;line-height:1.5}
 footer{border-top:1px solid var(--line);font-size:.875rem;color:var(--muted)}
-footer .wrap{display:flex;justify-content:space-between;align-items:baseline;gap:.5rem 1.5rem;flex-wrap:wrap;padding-block:1.15rem}
+footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:.65rem 1.5rem;flex-wrap:wrap;padding-block:1.15rem}
+footer p{margin:0}
 footer p a{white-space:nowrap;margin-inline-start:.35rem}
+footer .eligibility{display:grid;gap:.08rem;text-align:center;line-height:1.35}
+footer .eligibility strong{color:var(--text);font-size:.72rem;letter-spacing:.055em;text-transform:uppercase}
 footer .back-top{color:inherit}
 @media(max-width:900px){
   .wrap{width:calc(100% - 64px)}
@@ -139,6 +142,8 @@ footer .back-top{color:inherit}
   .position{grid-row:2;font-size:.9rem}
   .role-summary{grid-row:4}
   h2{margin-bottom:1.25rem}
+  footer .wrap{justify-content:center;text-align:center}
+  footer .footer-email{width:100%}
 }
 @media(prefers-reduced-motion:reduce){:root{scroll-behavior:auto}}
 @media print{
